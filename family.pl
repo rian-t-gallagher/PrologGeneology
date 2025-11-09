@@ -246,3 +246,15 @@ age(tieler_black, 30).
 age(landon_smith, 15).
 age(autumn_smith, 12).
 age(zach_smith, 14).
+
+% Core Relations
+parent(Parent, Child) :- child(Child, Parent).
+
+sibling(Sibling1, Sibling2) :- 
+    parent(Parent, Sibling1), 
+    parent(Parent, Sibling2), 
+    Sibling1 \= Sibling2.
+
+grandparent(GrandParent, GrandChild) :- 
+    parent(GrandParent, Parent), 
+    parent(Parent, GrandChild).
