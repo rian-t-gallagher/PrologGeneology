@@ -258,3 +258,24 @@ sibling(Sibling1, Sibling2) :-
 grandparent(GrandParent, GrandChild) :- 
     parent(GrandParent, Parent), 
     parent(Parent, GrandChild).
+
+% Helper for calculating ancestor at a given distance
+ancestor_at_distance(Ancestor, Descendant, 1) :-
+    parent(Ancestor, Descendant).
+
+ancestor_at_distance(Ancestor, Descendant, Distance) :-
+    Distance > 1,
+    parent(Parent, Descendant),
+    Distance1 is Distance - 1,
+    ancestor_at_distance(Ancestor, Parent, Distance1).
+
+% Helper to get child with age
+child_with_age(Parent, Child, Age) :-
+    parent(Parent, Child),
+    age(Child, Age).
+
+nthchild(Child, Parent, N) :-
+    findall(Age-ChildName, child_with_age(Parent, ChildName, Age), ChildAgeList),
+    sort(ChildAgeList, SortedList),  
+    reverse(SortedList, ReversedList),  
+    nth1(N, ReversedList, _-Child).  
