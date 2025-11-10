@@ -1,0 +1,257 @@
+=== ALL COUSIN RELATIONSHIPS ===
+Found 254 cousin relationships:
+
+autumn_smith and chelsea_smith are 1st cousins 1 times removed
+autumn_smith and jill_christman are 1st cousins 1 times removed
+autumn_smith and jolee_gallagher are 1st cousins 1 times removed
+autumn_smith and raelee_gallagher are 2nd cousins
+autumn_smith and rian_gallagher are 2nd cousins
+autumn_smith and sierra_smith are 1st cousins 1 times removed
+autumn_smith and tieler_black are 2nd cousins
+autumn_smith and zach_smith are 2nd cousins
+barbara_gallagher and ricky_ritchie are 1st cousins
+billy_gallagher and ricky_ritchie are 1st cousins
+bob_hoard and ricky_ritchie are 1st cousins
+brent_hoard and jimmy_gallagher are 1st cousins
+brent_hoard and kenna_gallagher are 1st cousins 1 times removed
+brent_hoard and mike_gallagher are 1st cousins
+brent_hoard and raelee_gallagher are 1st cousins 1 times removed
+brent_hoard and rian_gallagher are 1st cousins 1 times removed
+brent_hoard and ricky_ritchie are 1st cousins 1 times removed
+brent_hoard and sam_gallagher are 1st cousins 1 times removed
+brent_hoard and tom_gallagher are 1st cousins
+brian_hoard and jimmy_gallagher are 1st cousins
+brian_hoard and kenna_gallagher are 1st cousins 1 times removed
+brian_hoard and mike_gallagher are 1st cousins
+brian_hoard and raelee_gallagher are 1st cousins 1 times removed
+brian_hoard and rian_gallagher are 1st cousins 1 times removed
+brian_hoard and ricky_ritchie are 1st cousins 1 times removed
+brian_hoard and sam_gallagher are 1st cousins 1 times removed
+brian_hoard and tom_gallagher are 1st cousins
+brielle_neuhauser and jill_christman are 1st cousins 1 times removed
+brielle_neuhauser and jolee_gallagher are 1st cousins 1 times removed
+brielle_neuhauser and raelee_gallagher are 2nd cousins
+brielle_neuhauser and rian_gallagher are 2nd cousins
+brielle_neuhauser and tieler_black are 2nd cousins
+brycen_neuhauser and jill_christman are 1st cousins 1 times removed
+brycen_neuhauser and jolee_gallagher are 1st cousins 1 times removed
+brycen_neuhauser and raelee_gallagher are 2nd cousins
+brycen_neuhauser and rian_gallagher are 2nd cousins
+brycen_neuhauser and tieler_black are 2nd cousins
+chelsea_smith and autumn_smith are 1st cousins 1 times removed
+chelsea_smith and eric_smith are 1st cousins
+chelsea_smith and erin_walker are 1st cousins
+chelsea_smith and jill_christman are 1st cousins
+chelsea_smith and jolee_gallagher are 1st cousins
+chelsea_smith and landon_smith are 1st cousins 1 times removed
+chelsea_smith and raelee_gallagher are 1st cousins 1 times removed
+chelsea_smith and rian_gallagher are 1st cousins 1 times removed
+chelsea_smith and tieler_black are 1st cousins 1 times removed
+darcie_davenport and debbie_gallagher are 1st cousins
+darcie_davenport and jimmy_gallagher are 1st cousins
+darcie_davenport and kenna_gallagher are 1st cousins 1 times removed
+darcie_davenport and mike_gallagher are 1st cousins
+darcie_davenport and raelee_gallagher are 1st cousins 1 times removed
+darcie_davenport and rian_gallagher are 1st cousins 1 times removed
+darcie_davenport and ricky_gallagher are 1st cousins
+darcie_davenport and sam_gallagher are 1st cousins 1 times removed
+darcie_davenport and tom_gallagher are 1st cousins
+debbie_gallagher and darcie_davenport are 1st cousins
+debbie_gallagher and jimmy_gallagher are 1st cousins
+debbie_gallagher and kenna_gallagher are 1st cousins 1 times removed
+debbie_gallagher and mike_davenport are 1st cousins
+debbie_gallagher and mike_gallagher are 1st cousins
+debbie_gallagher and raelee_gallagher are 1st cousins 1 times removed
+debbie_gallagher and rian_gallagher are 1st cousins 1 times removed
+debbie_gallagher and sam_gallagher are 1st cousins 1 times removed
+debbie_gallagher and tom_gallagher are 1st cousins
+eric_smith and chelsea_smith are 1st cousins
+eric_smith and jill_christman are 1st cousins
+eric_smith and jolee_gallagher are 1st cousins
+eric_smith and raelee_gallagher are 1st cousins 1 times removed
+eric_smith and rian_gallagher are 1st cousins 1 times removed
+eric_smith and sierra_smith are 1st cousins
+eric_smith and tieler_black are 1st cousins 1 times removed
+eric_smith and zach_smith are 1st cousins 1 times removed
+erin_walker and chelsea_smith are 1st cousins
+erin_walker and jill_christman are 1st cousins
+erin_walker and jolee_gallagher are 1st cousins
+erin_walker and raelee_gallagher are 1st cousins 1 times removed
+erin_walker and rian_gallagher are 1st cousins 1 times removed
+erin_walker and sierra_smith are 1st cousins
+erin_walker and tieler_black are 1st cousins 1 times removed
+erin_walker and zach_smith are 1st cousins 1 times removed
+jill_christman and autumn_smith are 1st cousins 1 times removed
+jill_christman and brielle_neuhauser are 1st cousins 1 times removed
+jill_christman and brycen_neuhauser are 1st cousins 1 times removed
+jill_christman and chelsea_smith are 1st cousins
+jill_christman and eric_smith are 1st cousins
+jill_christman and erin_walker are 1st cousins
+jill_christman and landon_smith are 1st cousins 1 times removed
+jill_christman and melissa_neuhauser are 1st cousins
+jill_christman and sierra_smith are 1st cousins
+jill_christman and zach_smith are 1st cousins 1 times removed
+jimmy_gallagher and brent_hoard are 1st cousins
+jimmy_gallagher and brian_hoard are 1st cousins
+jimmy_gallagher and darcie_davenport are 1st cousins
+jimmy_gallagher and debbie_gallagher are 1st cousins
+jimmy_gallagher and mike_davenport are 1st cousins
+jimmy_gallagher and ricky_gallagher are 1st cousins
+jimmy_gallagher and ricky_ritchie are 1st cousins 1 times removed
+jolee_gallagher and autumn_smith are 1st cousins 1 times removed
+jolee_gallagher and brielle_neuhauser are 1st cousins 1 times removed
+jolee_gallagher and brycen_neuhauser are 1st cousins 1 times removed
+jolee_gallagher and chelsea_smith are 1st cousins
+jolee_gallagher and eric_smith are 1st cousins
+jolee_gallagher and erin_walker are 1st cousins
+jolee_gallagher and landon_smith are 1st cousins 1 times removed
+jolee_gallagher and melissa_neuhauser are 1st cousins
+jolee_gallagher and sierra_smith are 1st cousins
+jolee_gallagher and zach_smith are 1st cousins 1 times removed
+kenna_gallagher and brent_hoard are 1st cousins 1 times removed
+kenna_gallagher and brian_hoard are 1st cousins 1 times removed
+kenna_gallagher and darcie_davenport are 1st cousins 1 times removed
+kenna_gallagher and debbie_gallagher are 1st cousins 1 times removed
+kenna_gallagher and mike_davenport are 1st cousins 1 times removed
+kenna_gallagher and raelee_gallagher are 1st cousins
+kenna_gallagher and rian_gallagher are 1st cousins
+kenna_gallagher and ricky_gallagher are 1st cousins 1 times removed
+kenna_gallagher and ricky_ritchie are 1st cousins 2 times removed
+kenna_gallagher and sam_gallagher are 1st cousins
+landon_smith and chelsea_smith are 1st cousins 1 times removed
+landon_smith and jill_christman are 1st cousins 1 times removed
+landon_smith and jolee_gallagher are 1st cousins 1 times removed
+landon_smith and raelee_gallagher are 2nd cousins
+landon_smith and rian_gallagher are 2nd cousins
+landon_smith and sierra_smith are 1st cousins 1 times removed
+landon_smith and tieler_black are 2nd cousins
+landon_smith and zach_smith are 2nd cousins
+melissa_neuhauser and jill_christman are 1st cousins
+melissa_neuhauser and jolee_gallagher are 1st cousins
+melissa_neuhauser and raelee_gallagher are 1st cousins 1 times removed
+melissa_neuhauser and rian_gallagher are 1st cousins 1 times removed
+melissa_neuhauser and tieler_black are 1st cousins 1 times removed
+mike_davenport and debbie_gallagher are 1st cousins
+mike_davenport and jimmy_gallagher are 1st cousins
+mike_davenport and kenna_gallagher are 1st cousins 1 times removed
+mike_davenport and mike_gallagher are 1st cousins
+mike_davenport and raelee_gallagher are 1st cousins 1 times removed
+mike_davenport and rian_gallagher are 1st cousins 1 times removed
+mike_davenport and ricky_gallagher are 1st cousins
+mike_davenport and sam_gallagher are 1st cousins 1 times removed
+mike_davenport and tom_gallagher are 1st cousins
+mike_gallagher and brent_hoard are 1st cousins
+mike_gallagher and brian_hoard are 1st cousins
+mike_gallagher and darcie_davenport are 1st cousins
+mike_gallagher and debbie_gallagher are 1st cousins
+mike_gallagher and mike_davenport are 1st cousins
+mike_gallagher and ricky_gallagher are 1st cousins
+mike_gallagher and ricky_ritchie are 1st cousins 1 times removed
+raelee_gallagher and autumn_smith are 2nd cousins
+raelee_gallagher and brent_hoard are 1st cousins 1 times removed
+raelee_gallagher and brian_hoard are 1st cousins 1 times removed
+raelee_gallagher and brielle_neuhauser are 2nd cousins
+raelee_gallagher and brycen_neuhauser are 2nd cousins
+raelee_gallagher and chelsea_smith are 1st cousins 1 times removed
+raelee_gallagher and darcie_davenport are 1st cousins 1 times removed
+raelee_gallagher and debbie_gallagher are 1st cousins 1 times removed
+raelee_gallagher and eric_smith are 1st cousins 1 times removed
+raelee_gallagher and erin_walker are 1st cousins 1 times removed
+raelee_gallagher and kenna_gallagher are 1st cousins
+raelee_gallagher and landon_smith are 2nd cousins
+raelee_gallagher and melissa_neuhauser are 1st cousins 1 times removed
+raelee_gallagher and mike_davenport are 1st cousins 1 times removed
+raelee_gallagher and ricky_gallagher are 1st cousins 1 times removed
+raelee_gallagher and ricky_ritchie are 1st cousins 2 times removed
+raelee_gallagher and sam_gallagher are 1st cousins
+raelee_gallagher and sierra_smith are 1st cousins 1 times removed
+raelee_gallagher and tieler_black are 1st cousins
+raelee_gallagher and zach_smith are 2nd cousins
+rian_gallagher and autumn_smith are 2nd cousins
+rian_gallagher and brent_hoard are 1st cousins 1 times removed
+rian_gallagher and brian_hoard are 1st cousins 1 times removed
+rian_gallagher and brielle_neuhauser are 2nd cousins
+rian_gallagher and brycen_neuhauser are 2nd cousins
+rian_gallagher and chelsea_smith are 1st cousins 1 times removed
+rian_gallagher and darcie_davenport are 1st cousins 1 times removed
+rian_gallagher and debbie_gallagher are 1st cousins 1 times removed
+rian_gallagher and eric_smith are 1st cousins 1 times removed
+rian_gallagher and erin_walker are 1st cousins 1 times removed
+rian_gallagher and kenna_gallagher are 1st cousins
+rian_gallagher and landon_smith are 2nd cousins
+rian_gallagher and melissa_neuhauser are 1st cousins 1 times removed
+rian_gallagher and mike_davenport are 1st cousins 1 times removed
+rian_gallagher and ricky_gallagher are 1st cousins 1 times removed
+rian_gallagher and ricky_ritchie are 1st cousins 2 times removed
+rian_gallagher and sam_gallagher are 1st cousins
+rian_gallagher and sierra_smith are 1st cousins 1 times removed
+rian_gallagher and tieler_black are 1st cousins
+rian_gallagher and zach_smith are 2nd cousins
+ricky_gallagher and darcie_davenport are 1st cousins
+ricky_gallagher and jimmy_gallagher are 1st cousins
+ricky_gallagher and kenna_gallagher are 1st cousins 1 times removed
+ricky_gallagher and mike_davenport are 1st cousins
+ricky_gallagher and mike_gallagher are 1st cousins
+ricky_gallagher and raelee_gallagher are 1st cousins 1 times removed
+ricky_gallagher and rian_gallagher are 1st cousins 1 times removed
+ricky_gallagher and sam_gallagher are 1st cousins 1 times removed
+ricky_gallagher and tom_gallagher are 1st cousins
+ricky_ritchie and barbara_gallagher are 1st cousins
+ricky_ritchie and billy_gallagher are 1st cousins
+ricky_ritchie and bob_hoard are 1st cousins
+ricky_ritchie and brent_hoard are 1st cousins 1 times removed
+ricky_ritchie and brian_hoard are 1st cousins 1 times removed
+ricky_ritchie and jimmy_gallagher are 1st cousins 1 times removed
+ricky_ritchie and kenna_gallagher are 1st cousins 2 times removed
+ricky_ritchie and mike_gallagher are 1st cousins 1 times removed
+ricky_ritchie and raelee_gallagher are 1st cousins 2 times removed
+ricky_ritchie and rian_gallagher are 1st cousins 2 times removed
+ricky_ritchie and sam_gallagher are 1st cousins 2 times removed
+ricky_ritchie and tom_gallagher are 1st cousins 1 times removed
+sam_gallagher and brent_hoard are 1st cousins 1 times removed
+sam_gallagher and brian_hoard are 1st cousins 1 times removed
+sam_gallagher and darcie_davenport are 1st cousins 1 times removed
+sam_gallagher and debbie_gallagher are 1st cousins 1 times removed
+sam_gallagher and kenna_gallagher are 1st cousins
+sam_gallagher and mike_davenport are 1st cousins 1 times removed
+sam_gallagher and raelee_gallagher are 1st cousins
+sam_gallagher and rian_gallagher are 1st cousins
+sam_gallagher and ricky_gallagher are 1st cousins 1 times removed
+sam_gallagher and ricky_ritchie are 1st cousins 2 times removed
+sierra_smith and autumn_smith are 1st cousins 1 times removed
+sierra_smith and eric_smith are 1st cousins
+sierra_smith and erin_walker are 1st cousins
+sierra_smith and jill_christman are 1st cousins
+sierra_smith and jolee_gallagher are 1st cousins
+sierra_smith and landon_smith are 1st cousins 1 times removed
+sierra_smith and raelee_gallagher are 1st cousins 1 times removed
+sierra_smith and rian_gallagher are 1st cousins 1 times removed
+sierra_smith and tieler_black are 1st cousins 1 times removed
+tieler_black and autumn_smith are 2nd cousins
+tieler_black and brielle_neuhauser are 2nd cousins
+tieler_black and brycen_neuhauser are 2nd cousins
+tieler_black and chelsea_smith are 1st cousins 1 times removed
+tieler_black and eric_smith are 1st cousins 1 times removed
+tieler_black and erin_walker are 1st cousins 1 times removed
+tieler_black and landon_smith are 2nd cousins
+tieler_black and melissa_neuhauser are 1st cousins 1 times removed
+tieler_black and raelee_gallagher are 1st cousins
+tieler_black and rian_gallagher are 1st cousins
+tieler_black and sierra_smith are 1st cousins 1 times removed
+tieler_black and zach_smith are 2nd cousins
+tom_gallagher and brent_hoard are 1st cousins
+tom_gallagher and brian_hoard are 1st cousins
+tom_gallagher and darcie_davenport are 1st cousins
+tom_gallagher and debbie_gallagher are 1st cousins
+tom_gallagher and mike_davenport are 1st cousins
+tom_gallagher and ricky_gallagher are 1st cousins
+tom_gallagher and ricky_ritchie are 1st cousins 1 times removed
+zach_smith and autumn_smith are 2nd cousins
+zach_smith and eric_smith are 1st cousins 1 times removed
+zach_smith and erin_walker are 1st cousins 1 times removed
+zach_smith and jill_christman are 1st cousins 1 times removed
+zach_smith and jolee_gallagher are 1st cousins 1 times removed
+zach_smith and landon_smith are 2nd cousins
+zach_smith and raelee_gallagher are 2nd cousins
+zach_smith and rian_gallagher are 2nd cousins
+zach_smith and tieler_black are 2nd cousins

@@ -23,7 +23,7 @@ Now (in script mode, meaning you capture the responses) query the program to fin
 Next, still in script mode, find all kth children of each parent, where K is a variable, as is the variable for the kth child. Your query should look like
 |-? kthchild(C,P,K).
 
-### Project Roadmap ###
+### Project Roadmap ### Generated using ChatGPT
 Phase 0 - Setup & Skeleton
     - Install & Launch SWI-Prolog
     - Create repo/folder with files
@@ -68,3 +68,8 @@ Phase 7 - Final QA
 - Both required queries return non-empty results
 - No duplicate cousin pairs
 - results.txt is produced without errors
+
+
+
+
+

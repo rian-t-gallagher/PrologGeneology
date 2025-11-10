@@ -1,7 +1,5 @@
-% family.pl
 
 /*
-
 Family Tree:
 
 Dad's Mom's side:
@@ -73,7 +71,7 @@ Lenor Christman + David Christman
             - Brielle Neuhauser
 */
 
-% Dad's Mom's Side 5th Generation to 4th Generation
+% Dad Mom Side 5th Generation to 4th Generation
 child(robert_hoard, burt_hoard).
 child(ruth_ritchie, burt_hoard).
 child(william_hoard, burt_hoard).
@@ -85,10 +83,10 @@ child(william_hoard, mabel_hoard).
 child(ricky_ritchie, ruth_ritchie).
 child(ricky_ritchie, joe_ritchie).
 child(barbara_gallagher, william_hoard).
-child(barbara_gallagher, mary_katherine_hoard).
-child(billy_hoard, william_hoard).
-child(billy_hoard, mary_katherine_hoard).
+child(billy_gallagher, william_hoard).
 child(bob_hoard, william_hoard).
+child(barbara_gallagher, mary_katherine_hoard).
+child(billy_gallagher, mary_katherine_hoard).
 child(bob_hoard, mary_katherine_hoard).
 
 % Dad's Mom's Side 3rd Generation to 2nd Generation
@@ -116,13 +114,17 @@ child(mike_gallagher, jim_gallagher).
 child(jimmy_gallagher, jim_gallagher).
 child(debbie_gallagher, dick_gallagher).
 child(ricky_gallagher, dick_gallagher).
+child(debbie_gallagher, tracy_gallagher).
+child(ricky_gallagher, tracy_gallagher).
 child(mike_davenport, maryann_davenport).
 child(darcie_davenport, maryann_davenport).
+child(mike_davenport, bill_davenport).
+child(darcie_davenport, bill_davenport).
 
 % Mom's Mom's Side 4th Generation to 3rd Generation
-child(doug_smith, meryl_smith).
-child(deryl_smith, meryl_smith).
-child(marilyn_christman, meryl_smith).
+child(doug_smith, merle_smith).
+child(deryl_smith, merle_smith).
+child(marilyn_christman, merle_smith).
 child(doug_smith, alice_smith).
 child(deryl_smith, alice_smith).
 child(marilyn_christman, alice_smith).
@@ -136,8 +138,10 @@ child(eric_smith, deryl_smith).
 child(eric_smith, chris_smith).
 child(erin_walker, deryl_smith).
 child(erin_walker, chris_smith).
+child(jolee_gallagher, marilyn_christman).
+child(jill_christman, marilyn_christman).
 
-% Mom's Dad's Side 4nd Generation to 3st Generation
+% Mom's Dad's Side 4th Generation to 3rd Generation
 child(marc_christman, lenor_christman).
 child(denny_christman, lenor_christman).
 child(marc_christman, david_christman).
@@ -259,15 +263,37 @@ grandparent(GrandParent, GrandChild) :-
     parent(GrandParent, Parent), 
     parent(Parent, GrandChild).
 
+% Uncle/Aunt relationship
+uncle_or_aunt(UncleAunt, NieceNephew) :-
+    parent(Parent, NieceNephew),
+    sibling(Parent, UncleAunt).
+
 % Helper for calculating ancestor at a given distance
 ancestor_at_distance(Ancestor, Descendant, 1) :-
     parent(Ancestor, Descendant).
 
 ancestor_at_distance(Ancestor, Descendant, Distance) :-
+    integer(Distance),
     Distance > 1,
     parent(Parent, Descendant),
     Distance1 is Distance - 1,
     ancestor_at_distance(Ancestor, Parent, Distance1).
+
+% Helper for when distance is unbound
+ancestor_at_distance(Ancestor, Descendant, Distance) :-
+    var(Distance),
+    between(1, 10, Distance),
+    ancestor_at_distance_check(Ancestor, Descendant, Distance).
+
+% Helper to check if ancestor relationship exists at specific distance
+ancestor_at_distance_check(Ancestor, Descendant, 1) :-
+    parent(Ancestor, Descendant).
+
+ancestor_at_distance_check(Ancestor, Descendant, Distance) :-
+    Distance > 1,
+    parent(Parent, Descendant),
+    Distance1 is Distance - 1,
+    ancestor_at_distance_check(Ancestor, Parent, Distance1).
 
 % Helper to get child with age
 child_with_age(Parent, Child, Age) :-
@@ -275,7 +301,46 @@ child_with_age(Parent, Child, Age) :-
     age(Child, Age).
 
 nthchild(Child, Parent, N) :-
+    parent(Parent, _),
     findall(Age-ChildName, child_with_age(Parent, ChildName, Age), ChildAgeList),
+    ChildAgeList \= [],
     sort(ChildAgeList, SortedList),  
-    reverse(SortedList, ReversedList),  
-    nth1(N, ReversedList, _-Child).  
+    reverse(SortedList, ReversedList),
+    nth1(N, ReversedList, _-Child).
+
+% Cousin Relationships
+
+% Helper to find common ancestor and the distances to each person
+common_ancestor_with_distances(Person1, Person2, Ancestor, Dist1, Dist2) :-
+    ancestor_at_distance(Ancestor, Person1, Dist1),
+    ancestor_at_distance(Ancestor, Person2, Dist2),
+    Person1 \= Person2,
+    \+ sibling(Person1, Person2),
+    \+ ancestor_at_distance(Person1, Person2, _), 
+    \+ ancestor_at_distance(Person2, Person1, _),  
+    \+ uncle_or_aunt(Person1, Person2),  
+    \+ uncle_or_aunt(Person2, Person1). 
+
+% nth cousins share a common ancestor at the same distance
+nthcousin(Cousin1, Cousin2, N) :-
+    common_ancestor_with_distances(Cousin1, Cousin2, _Ancestor, Distance, Distance),
+    Distance >= 2, 
+    N is Distance - 1.
+
+% nth cousin k-times remove
+nthcousinkremoved(Cousin1, Cousin2, N, K) :-
+    common_ancestor_with_distances(Cousin1, Cousin2, _Ancestor, Dist1, Dist2),
+    min_list([Dist1, Dist2], MinDist),
+    max_list([Dist1, Dist2], MaxDist),
+    MinDist >= 2, 
+    N is MinDist - 1, 
+    K is MaxDist - MinDist, 
+    findall([D1, D2], common_ancestor_with_distances(Cousin1, Cousin2, _, D1, D2), AllDistances),
+    maplist(sum_distances, AllDistances, Sums),
+    min_list(Sums, MinSum),
+    Dist1 + Dist2 =< MinSum + 1,
+    N =< 3.
+
+% Helper to sum distance pairs
+sum_distances([D1, D2], Total) :-
+    Total is D1 + D2.  
